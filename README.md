@@ -9,13 +9,9 @@
 - 🔭 AWS-CLF01 Certified.
 
 ### Connect With Me
-[Twitter](https://twitter.com/sumanshunankana) | [YouTube](https://www.youtube.com/channel/UCjNw0PpE3gKX_GCKMkT2BUA) | [Linkedin](https://www.linkedin.com/in/sumanshu-nankana-483b483b/)
+[Instagram](https://www.instagram.com/sumanshu.nankana/) | [Twitter](https://twitter.com/sumanshunankana) | [YouTube](https://www.youtube.com/channel/UCjNw0PpE3gKX_GCKMkT2BUA) | [Linkedin](https://www.linkedin.com/in/sumanshu-nankana-483b483b/)
 
 [Read my blogs](https://sumanshunankana.hashnode.dev/)
-
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Sumanshu-Nankana&layout=compact)
-
 
 ![Sumanshu's GitHub stats](https://github-readme-stats.vercel.app/api?username=Sumanshu-Nankana&show_icons=true&theme=radical)
 
